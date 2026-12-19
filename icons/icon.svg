@@ -1,33 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><clipPath id="ball"><circle cx="236" cy="205" r="118"/></clipPath></defs>
   <rect width="512" height="512" rx="112" fill="#2b2a6b"/>
-  <g fill="#f5c542">
-    <path d="M92 108 l8 22 l22 8 l-22 8 l-8 22 l-8 -22 l-22 -8 l22 -8 z"/>
-    <path d="M420 86 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6 z"/>
-    <circle cx="438" cy="196" r="7"/>
-    <circle cx="70" cy="226" r="6"/>
-  </g>
-  <path d="M138 196 C120 120 150 98 214 140 Z" fill="#ff94b8"/>
-  <path d="M152 180 C144 136 162 126 198 148 Z" fill="#ff6f9f"/>
-  <path d="M374 196 C392 120 362 98 298 140 Z" fill="#ff94b8"/>
-  <path d="M360 180 C368 136 350 126 314 148 Z" fill="#ff6f9f"/>
-  <circle cx="256" cy="290" r="156" fill="#ffb8cf"/>
-  <rect x="222" y="148" width="68" height="14" rx="7" fill="#e0789d"/>
-  <ellipse cx="160" cy="318" rx="30" ry="19" fill="#ff8db2"/>
-  <ellipse cx="352" cy="318" rx="30" ry="19" fill="#ff8db2"/>
-  <ellipse cx="196" cy="262" rx="22" ry="26" fill="#2a1f2d"/>
-  <ellipse cx="316" cy="262" rx="22" ry="26" fill="#2a1f2d"/>
-  <circle cx="204" cy="252" r="8.5" fill="#ffffff"/>
-  <circle cx="324" cy="252" r="8.5" fill="#ffffff"/>
-  <circle cx="189" cy="273" r="4" fill="#ffffff"/>
-  <circle cx="309" cy="273" r="4" fill="#ffffff"/>
-  <ellipse cx="256" cy="312" rx="54" ry="37" fill="#ff94b8"/>
-  <ellipse cx="237" cy="312" rx="10" ry="13" fill="#d4547f"/>
-  <ellipse cx="275" cy="312" rx="10" ry="13" fill="#d4547f"/>
-  <path d="M234 360 Q256 377 278 360" fill="none" stroke="#c94a76" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="256" cy="448" r="54" fill="#f5c542"/>
-  <circle cx="256" cy="448" r="42" fill="none" stroke="#d9a520" stroke-width="6"/>
-  <text x="256" y="472" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="66" fill="#a8790c">€</text>
-  <ellipse cx="200" cy="442" rx="24" ry="30" fill="#ff94b8"/>
-  <ellipse cx="312" cy="442" rx="24" ry="30" fill="#ff94b8"/>
-  <path d="M200 422 v18 M312 422 v18" stroke="#e0789d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="236" cy="213" r="118" fill="#1c1b4d"/>
+  <circle cx="236" cy="205" r="118" fill="#ffffff"/>
+  <g clip-path="url(#ball)" fill="#1f1e3a"><polygon points="236.0,163.0 275.9,192.0 260.7,239.0 211.3,239.0 196.1,192.0"/><polygon points="236.0,131.0 194.2,100.6 210.1,51.4 261.9,51.4 277.8,100.6"/><polygon points="306.4,182.1 322.4,132.9 374.1,132.9 390.1,182.1 348.2,212.5"/><polygon points="279.5,264.9 331.2,264.9 347.2,314.1 305.4,344.5 263.5,314.1"/><polygon points="192.5,264.9 208.5,314.1 166.6,344.5 124.8,314.1 140.8,264.9"/><polygon points="165.6,182.1 123.8,212.5 81.9,182.1 97.9,132.9 149.6,132.9"/></g>
+  <g clip-path="url(#ball)" stroke="#1f1e3a" stroke-width="6" stroke-linecap="round"><line x1="236.0" y1="163.0" x2="236.0" y2="131.0"/><line x1="275.9" y1="192.0" x2="306.4" y2="182.1"/><line x1="260.7" y1="239.0" x2="279.5" y2="264.9"/><line x1="211.3" y1="239.0" x2="192.5" y2="264.9"/><line x1="196.1" y1="192.0" x2="165.6" y2="182.1"/><line x1="194.2" y1="100.6" x2="348.2" y2="212.5"/><line x1="322.4" y1="132.9" x2="263.5" y2="314.1"/><line x1="331.2" y1="264.9" x2="140.8" y2="264.9"/><line x1="208.5" y1="314.1" x2="149.6" y2="132.9"/><line x1="123.8" y1="212.5" x2="277.8" y2="100.6"/></g>
+  <circle cx="236" cy="205" r="118" fill="none" stroke="#1f1e3a" stroke-width="6"/>
+  <circle cx="368" cy="122" r="50" fill="#f5c542" stroke="#2b2a6b" stroke-width="8"/>
+  <circle cx="368" cy="122" r="36" fill="none" stroke="#d9a520" stroke-width="5"/>
+  <text x="368" y="143" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="56" fill="#a8790c">€</text>
+  <text x="256" y="436" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="2" fill="#ffffff">SCOMMESSE</text>
+  <rect x="146" y="456" width="220" height="8" rx="4" fill="#f5c542"/>
 </svg>
